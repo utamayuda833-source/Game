@@ -1,0 +1,1987 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0f0c29" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Math Challenge" />
+    
+    <title>Math Challenge Pro - Game Edukasi</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIk1hdGggQ2hhbGxlbmdlIFBybyIsCiAgInNob3J0X25hbWUiOiAiTWF0aCBDaGFsbGVuZ2UiLAogICJkZXNjcmlwdGlvbiI6ICJHYW1lIGVkdWthc2kgbWF0ZW1hdGlrYSBpbnRlcmFrdGlmIiwKICAic3RhcnRfdXJsIjogIi4iLAogICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLAogICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMwZjBjMjkiLAogICJ0aGVtZV9jb2xvciI6ICIjMGYwYzI5IiwKICAiaWNvbnMiOiBbCiAgICB7CiAgICAgICJzcmMiOiAiZGF0YTppbWFnZS9zdmcreG1sLDxzdmcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyB2aWV3Qm94PScwIDAgNTEyIDUxMic+PHJlY3Qgd2lkdGg9JzUxMicgaGVpZ2h0PSc1MTInIHJ4PSc4MCcgZmlsbD0nJTIzMGYwYzI5Jy8+PHRleHQgeD0nNTAlJyB5PSc1MCUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGR5PScuMzVlbScgZm9udC1zaXplPScyMjAnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtZmFtaWx5PSdTZWdvaSBVSSxTYW5zLXNlcmlmJyBmaWxsPSclMjNmZmQ3MDAnPvCfjq48L3RleHQ+PC9zdmc+IiwKICAgICAgInNpemVzIjogIjUxMng1MTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIiwKICAgICAgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIgogICAgfSwKICAgIHsKICAgICAgInNyYyI6ICJkYXRhOmltYWdlL3N2Zyt4bWwsc3ZnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zycgdmlld0JveD0nMCAwIDUxMiA1MTInPjxyZWN0IHdpZHRoPSc1MTInIGhlaWdodD0nNTEyJyByeD0nODAnIGZpbGw9JyUyMzBmMGMyOScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBkeT0nLjM1ZW0nIGZvbnQtc2l6ZT0nMjIwJyBmb250LXdlaWdodD0nNzAwJyBmb250LWZhbWlseT0nU2Vnb2kgVUksU2Fucy1zZXJpZicgZmlsbD0nJTIzZmZkNzAwJz7wn46uPC90ZXh0Pjwvc3ZnPiIsCiAgICAgICJzaXplcyI6ICIxOTJ4MTkyIiwKICAgICAgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIsCiAgICAgICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSIKICAgIH0sCiAgICB7CiAgICAgICJzcmMiOiAiZGF0YTppbWFnZS9zdmcreG1sLHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1MTIgNTEyJz48cmVjdCB3aWR0aD0nNTEyJyBoZWlnaHQ9JzUxMicgcng9JzUwMCcgZmlsbD0nJTIzMGYwYzI5Jy8+PHRleHQgeD0nNTAlJyB5PSc1MCUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGR5PScuMzVlbScgZm9udC1zaXplPScyMjAnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtZmFtaWx5PSdTZWdvaSBVSSxTYW5zLXNlcmlmJyBmaWxsPSclMjNmZmQ3MDAnPvCfjq48L3RleHQ+PC9zdmc+IiwKICAgICAgInNpemVzIjogIjUxMng1MTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIiwKICAgICAgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIgogICAgfQogIF0KfQ==" />
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    
+    <style>
+        /* ... SEMUA CSS SAMA SEPERTI SEBELUMNYA ... */
+        /* (Saya sertakan CSS lengkap di bawah agar tidak terlalu panjang di sini) */
+        
+        /* ============================================
+           ROOT VARIABLES (Tema)
+           ============================================ */
+        :root {
+            --bg-primary: #0f0c29;
+            --bg-secondary: #1a1742;
+            --bg-card: rgba(255, 255, 255, 0.07);
+            --bg-card-hover: rgba(255, 255, 255, 0.14);
+            --text-primary: #ffffff;
+            --text-secondary: #a8b5ff;
+            --text-muted: #6a7bb8;
+            --border-color: rgba(255, 255, 255, 0.06);
+            --shadow-color: rgba(0, 0, 0, 0.6);
+            --gradient-start: #0f0c29;
+            --gradient-end: #24243e;
+            --accent-color: #7f9cff;
+            --accent-gold: #ffd700;
+            --correct-color: #00c853;
+            --wrong-color: #ff1744;
+            --warning-color: #ffab40;
+            --option-bg: rgba(255, 255, 255, 0.07);
+            --option-border: rgba(255, 255, 255, 0.08);
+            --option-hover: rgba(255, 255, 255, 0.16);
+            --transition-speed: 0.4s;
+            --safe-bottom: env(safe-area-inset-bottom, 0px);
+        }
+
+        /* ===== TEMA TERANG ===== */
+        [data-theme="light"] {
+            --bg-primary: #f0f2f8;
+            --bg-secondary: #e4e8f0;
+            --bg-card: rgba(255, 255, 255, 0.85);
+            --bg-card-hover: rgba(200, 210, 240, 0.6);
+            --text-primary: #1a1a3e;
+            --text-secondary: #3a4a7a;
+            --text-muted: #6a7bb8;
+            --border-color: rgba(0, 0, 0, 0.08);
+            --shadow-color: rgba(0, 0, 0, 0.15);
+            --gradient-start: #e8ecf8;
+            --gradient-end: #d0d8ec;
+            --option-bg: rgba(255, 255, 255, 0.7);
+            --option-border: rgba(0, 0, 0, 0.08);
+            --option-hover: rgba(100, 130, 255, 0.15);
+            --accent-color: #4a6ad6;
+        }
+
+        /* ============================================
+           RESET & GLOBAL
+           ============================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, system-ui, -apple-system, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px;
+            transition: background var(--transition-speed) ease;
+            overflow-x: hidden;
+        }
+
+        .game-container {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 28px;
+            padding: 20px 18px;
+            max-width: 580px;
+            width: 100%;
+            box-shadow: 0 20px 40px var(--shadow-color);
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-speed) ease;
+            position: relative;
+            margin: 0 auto;
+        }
+
+        /* ===== PWA INSTALL BUTTON ===== */
+        .install-banner {
+            display: none;
+            background: linear-gradient(135deg, var(--accent-color), #5a6fd6);
+            color: #fff;
+            padding: 10px 16px;
+            border-radius: 14px;
+            margin-bottom: 12px;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            box-shadow: 0 4px 15px rgba(127, 156, 255, 0.2);
+            animation: fadeIn 0.5s ease;
+        }
+        .install-banner.show {
+            display: flex;
+        }
+        .install-banner .install-text {
+            font-size: clamp(12px, 2.5vw, 14px);
+            font-weight: 500;
+        }
+        .install-banner .install-text i {
+            margin-right: 8px;
+        }
+        .install-banner .install-btn {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: #fff;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: clamp(12px, 2.5vw, 13px);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            touch-action: manipulation;
+            white-space: nowrap;
+        }
+        .install-banner .install-btn:active {
+            transform: scale(0.94);
+        }
+        .install-banner .install-close {
+            background: none;
+            border: none;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 18px;
+            cursor: pointer;
+            padding: 0 4px;
+        }
+
+        /* ===== HEADER + THEME TOGGLE + MUSIC ===== */
+        .header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 4px;
+        }
+
+        .header-row h1 {
+            color: var(--text-primary);
+            font-size: clamp(18px, 5vw, 24px);
+            letter-spacing: 0.3px;
+            transition: color var(--transition-speed) ease;
+            flex: 1;
+            min-width: 120px;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .header-btn {
+            background: var(--option-bg);
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 6px 12px;
+            border-radius: 40px;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            white-space: nowrap;
+            min-height: 36px;
+            touch-action: manipulation;
+        }
+
+        .header-btn:hover {
+            background: var(--bg-card-hover);
+            transform: scale(1.03);
+        }
+
+        .header-btn:active {
+            transform: scale(0.94);
+        }
+
+        .header-btn i {
+            font-size: 14px;
+        }
+
+        .header-btn.music-on {
+            color: var(--accent-gold);
+            border-color: rgba(255, 215, 0, 0.3);
+            background: rgba(255, 215, 0, 0.1);
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: clamp(11px, 2.5vw, 13px);
+            margin-bottom: 12px;
+            text-align: center;
+            transition: color var(--transition-speed) ease;
+            min-height: 20px;
+        }
+
+        /* ===== LEVEL SELECTOR ===== */
+        .level-selector {
+            display: flex;
+            gap: 6px;
+            justify-content: center;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+
+        .level-btn {
+            background: var(--option-bg);
+            border: 2px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 5px 12px;
+            border-radius: 30px;
+            font-size: clamp(11px, 2vw, 13px);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            touch-action: manipulation;
+            white-space: nowrap;
+            min-height: 32px;
+        }
+
+        .level-btn:active {
+            transform: scale(0.94);
+        }
+
+        .level-btn.active {
+            background: var(--accent-color);
+            border-color: var(--accent-color);
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(127, 156, 255, 0.25);
+        }
+
+        /* ===== MULTIPLAYER CONTROLS ===== */
+        .multiplayer-controls {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .mp-btn {
+            background: var(--option-bg);
+            border: 2px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 5px 14px;
+            border-radius: 30px;
+            font-size: clamp(11px, 2vw, 13px);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            touch-action: manipulation;
+            min-height: 32px;
+        }
+
+        .mp-btn:active {
+            transform: scale(0.94);
+        }
+
+        .mp-btn.active {
+            border-color: var(--accent-gold);
+            color: var(--accent-gold);
+            background: rgba(255, 215, 0, 0.1);
+        }
+
+        .mp-btn i {
+            font-size: 13px;
+        }
+
+        /* ===== PLAYER SCORES ===== */
+        .player-scores {
+            display: none;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 10px;
+            padding: 6px 12px;
+            background: var(--option-bg);
+            border-radius: 14px;
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .player-scores.show {
+            display: flex;
+        }
+
+        .player-score-item {
+            text-align: center;
+            padding: 2px 4px;
+            transition: all 0.3s ease;
+        }
+
+        .player-score-item .pname {
+            font-size: clamp(10px, 2vw, 12px);
+            color: var(--text-muted);
+        }
+
+        .player-score-item .pscore {
+            font-size: clamp(20px, 5vw, 26px);
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+
+        .player-score-item .pscore.p1-color {
+            color: #4fc3f7;
+        }
+        .player-score-item .pscore.p2-color {
+            color: #ff8a65;
+        }
+
+        .player-score-item.active-turn .pname {
+            color: var(--accent-gold);
+        }
+        .player-score-item.active-turn .pscore {
+            color: var(--accent-gold);
+        }
+
+        .player-score-item.active-turn {
+            animation: turnPulse 1s ease infinite alternate;
+        }
+
+        @keyframes turnPulse {
+            0% { opacity: 0.7; transform: scale(0.97); }
+            100% { opacity: 1; transform: scale(1.03); }
+        }
+
+        /* ===== TOP BAR ===== */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--option-bg);
+            padding: 8px 14px;
+            border-radius: 14px;
+            margin-bottom: 12px;
+            border: 1px solid var(--border-color);
+            flex-wrap: wrap;
+            gap: 4px;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .top-bar .item {
+            color: var(--text-secondary);
+            font-size: clamp(11px, 2.5vw, 14px);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            transition: color var(--transition-speed) ease;
+        }
+
+        .top-bar .item .value {
+            color: var(--text-primary);
+            font-weight: bold;
+            font-size: clamp(15px, 3.5vw, 18px);
+            min-width: 24px;
+            transition: color var(--transition-speed) ease;
+        }
+
+        .top-bar .item .value.gold {
+            color: var(--accent-gold);
+        }
+
+        .top-bar .item .value.timer-warning {
+            color: var(--wrong-color);
+            animation: pulse 0.5s ease infinite alternate;
+        }
+
+        /* ===== PROGRESS ===== */
+        .progress-bar {
+            width: 100%;
+            height: 4px;
+            background: var(--option-bg);
+            border-radius: 4px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            transition: background var(--transition-speed) ease;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-color), var(--accent-gold));
+            width: 0%;
+            transition: width 0.3s ease;
+            border-radius: 4px;
+        }
+
+        /* ===== QUESTION ===== */
+        .question-area {
+            background: var(--option-bg);
+            border-radius: 18px;
+            padding: clamp(16px, 4vw, 28px) clamp(12px, 3vw, 20px);
+            margin-bottom: 14px;
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .question-text {
+            color: var(--text-primary);
+            font-size: clamp(28px, 8vw, 42px);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            transition: color var(--transition-speed) ease;
+            word-break: break-word;
+        }
+
+        .question-number {
+            color: var(--text-muted);
+            font-size: clamp(11px, 2.5vw, 13px);
+            margin-top: 4px;
+            transition: color var(--transition-speed) ease;
+        }
+
+        /* ===== OPTIONS ===== */
+        .options-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(8px, 2vw, 12px);
+            margin-bottom: 10px;
+        }
+
+        .option-btn {
+            background: var(--option-bg);
+            border: 2px solid var(--option-border);
+            color: var(--text-primary);
+            padding: clamp(12px, 3vw, 16px) 8px;
+            border-radius: 14px;
+            font-size: clamp(18px, 5vw, 24px);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            position: relative;
+            touch-action: manipulation;
+            -webkit-touch-callout: none;
+            user-select: none;
+            min-height: 54px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .option-btn:active:not(.disabled) {
+            transform: scale(0.94);
+        }
+
+        .option-btn .shortcut {
+            position: absolute;
+            top: 3px;
+            left: 8px;
+            font-size: clamp(9px, 2vw, 11px);
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .option-btn.correct {
+            background: var(--correct-color);
+            border-color: var(--correct-color);
+            animation: pop 0.3s ease;
+            color: #fff;
+        }
+
+        .option-btn.wrong {
+            background: var(--wrong-color);
+            border-color: var(--wrong-color);
+            animation: shake 0.3s ease;
+            color: #fff;
+        }
+
+        .option-btn.disabled {
+            pointer-events: none;
+            opacity: 0.5;
+        }
+
+        .option-btn.reveal-correct {
+            background: var(--correct-color);
+            border-color: var(--correct-color);
+            color: #fff;
+        }
+
+        @keyframes pop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.06); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-6px); }
+            75% { transform: translateX(6px); }
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            100% { opacity: 0.5; transform: scale(0.95); }
+        }
+
+        /* ===== FEEDBACK ===== */
+        .feedback {
+            min-height: 32px;
+            font-size: clamp(15px, 3.5vw, 18px);
+            font-weight: 600;
+            margin-bottom: 8px;
+            padding: 4px 6px;
+            border-radius: 10px;
+            transition: all 0.2s ease;
+            text-align: center;
+        }
+        .feedback.correct { color: var(--correct-color); }
+        .feedback.wrong { color: var(--wrong-color); }
+        .feedback.timeout { color: var(--warning-color); }
+
+        /* ===== NEXT BUTTON ===== */
+        .next-btn {
+            background: linear-gradient(135deg, var(--accent-color), #5a6fd6);
+            border: none;
+            color: #fff;
+            padding: clamp(10px, 2.5vw, 14px) clamp(20px, 5vw, 36px);
+            border-radius: 50px;
+            font-size: clamp(15px, 3.5vw, 18px);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: none;
+            margin: 0 auto;
+            box-shadow: 0 4px 15px rgba(127, 156, 255, 0.2);
+            touch-action: manipulation;
+            width: auto;
+            min-width: 140px;
+        }
+
+        .next-btn:active {
+            transform: scale(0.94);
+        }
+
+        .next-btn.show {
+            display: inline-block;
+        }
+
+        /* ===== GAME OVER ===== */
+        .game-over {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        .game-over.show {
+            display: block;
+        }
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(16px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        .game-over h2 {
+            color: var(--accent-gold);
+            font-size: clamp(24px, 6vw, 34px);
+            margin-bottom: 2px;
+            text-align: center;
+        }
+
+        .game-over .final-score {
+            font-size: clamp(44px, 12vw, 64px);
+            color: var(--text-primary);
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .game-over .final-label {
+            color: var(--text-secondary);
+            font-size: clamp(12px, 2.5vw, 14px);
+            text-align: center;
+            margin-top: -2px;
+        }
+
+        /* ===== STATISTIK ===== */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin: 12px 0;
+        }
+
+        .stat-card {
+            background: var(--option-bg);
+            padding: 10px 4px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-speed) ease;
+            text-align: center;
+        }
+
+        .stat-card .num {
+            font-size: clamp(20px, 5vw, 26px);
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+        .stat-card .label {
+            font-size: clamp(10px, 2vw, 12px);
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+        .stat-card .num.green { color: var(--correct-color); }
+        .stat-card .num.red { color: var(--wrong-color); }
+        .stat-card .num.gold { color: var(--accent-gold); }
+        .stat-card .num.blue { color: var(--accent-color); }
+
+        /* ===== GRAFIK ===== */
+        .chart-container {
+            background: var(--option-bg);
+            border-radius: 14px;
+            padding: 12px 10px 8px;
+            margin: 10px 0 12px;
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .chart-container h3 {
+            color: var(--text-secondary);
+            font-size: clamp(12px, 2.5vw, 14px);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .chart-bars {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-end;
+            height: clamp(80px, 20vw, 120px);
+            padding: 0 2px;
+            gap: 4px;
+        }
+
+        .chart-bar-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex: 1;
+            height: 100%;
+            justify-content: flex-end;
+        }
+
+        .chart-bar {
+            width: 100%;
+            max-width: 36px;
+            border-radius: 4px 4px 0 0;
+            min-height: 4px;
+            transition: height 0.6s ease;
+        }
+
+        .chart-bar.correct-bar {
+            background: var(--correct-color);
+        }
+        .chart-bar.wrong-bar {
+            background: var(--wrong-color);
+        }
+        .chart-bar.timeout-bar {
+            background: var(--warning-color);
+        }
+
+        .chart-label {
+            font-size: clamp(9px, 2vw, 11px);
+            color: var(--text-muted);
+            margin-top: 3px;
+        }
+
+        .chart-value {
+            font-size: clamp(9px, 2vw, 11px);
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 2px;
+        }
+
+        /* ===== LEADERBOARD ===== */
+        .leaderboard-section {
+            margin: 10px 0 10px;
+            background: var(--option-bg);
+            border-radius: 14px;
+            padding: 10px 12px;
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .leaderboard-section h3 {
+            color: var(--text-secondary);
+            font-size: clamp(12px, 2.5vw, 14px);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .lb-list {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            max-height: 120px;
+            overflow-y: auto;
+        }
+
+        .lb-list::-webkit-scrollbar {
+            width: 3px;
+        }
+        .lb-list::-webkit-scrollbar-thumb {
+            background: var(--text-muted);
+            border-radius: 3px;
+        }
+
+        .lb-item {
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-secondary);
+            font-size: clamp(12px, 2.5vw, 13px);
+            padding: 3px 8px;
+            border-radius: 6px;
+            background: var(--bg-card);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .lb-item .rank {
+            color: var(--text-muted);
+            font-weight: 600;
+            min-width: 24px;
+        }
+        .lb-item .lb-score {
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        /* ===== BUTTONS ===== */
+        .btn-group {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+
+        .btn-secondary {
+            background: var(--option-bg);
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: clamp(12px, 2.5vw, 13px);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            touch-action: manipulation;
+            min-height: 34px;
+        }
+
+        .btn-secondary:active {
+            transform: scale(0.94);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-color), #5a6fd6);
+            border: none;
+            color: #fff;
+            padding: 8px 24px;
+            border-radius: 30px;
+            font-size: clamp(14px, 3vw, 15px);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 15px rgba(127, 156, 255, 0.2);
+            touch-action: manipulation;
+            min-height: 38px;
+        }
+
+        .btn-primary:active {
+            transform: scale(0.94);
+        }
+
+        .btn-reset-bottom {
+            margin-top: 12px;
+            text-align: center;
+        }
+
+        /* ============================================
+                   RESPONSIVE MOBILE
+                   ============================================ */
+        @media (max-width: 480px) {
+            body { padding: 8px; align-items: flex-start; padding-top: 12px; }
+            .game-container { border-radius: 20px; padding: 14px 12px; }
+            .header-row h1 { font-size: 18px; }
+            .header-btn { font-size: 11px; padding: 4px 10px; min-height: 30px; }
+            .header-btn i { font-size: 12px; }
+            .options-grid { gap: 6px; }
+            .option-btn { min-height: 48px; font-size: 18px; padding: 8px 4px; border-radius: 12px; }
+            .option-btn .shortcut { top: 2px; left: 5px; font-size: 9px; }
+            .question-text { font-size: 26px; }
+            .question-area { padding: 14px 12px; border-radius: 14px; }
+            .top-bar { padding: 6px 10px; border-radius: 12px; gap: 2px; }
+            .top-bar .item { font-size: 11px; }
+            .top-bar .item .value { font-size: 14px; min-width: 20px; }
+            .stats-grid { gap: 6px; }
+            .stat-card { padding: 8px 2px; border-radius: 10px; }
+            .stat-card .num { font-size: 18px; }
+            .stat-card .label { font-size: 9px; }
+            .player-scores { gap: 12px; padding: 4px 8px; border-radius: 10px; }
+            .player-score-item .pscore { font-size: 20px; }
+            .player-score-item .pname { font-size: 10px; }
+            .level-btn { font-size: 10px; padding: 4px 10px; min-height: 28px; }
+            .mp-btn { font-size: 10px; padding: 4px 10px; min-height: 28px; }
+            .chart-bars { height: 70px; }
+            .chart-bar { max-width: 28px; }
+            .next-btn { font-size: 14px; padding: 10px 20px; min-width: 100px; }
+            .btn-primary { font-size: 13px; padding: 6px 18px; min-height: 34px; }
+            .btn-secondary { font-size: 11px; padding: 4px 12px; min-height: 30px; }
+            .game-over h2 { font-size: 24px; }
+            .game-over .final-score { font-size: 42px; }
+            .lb-item { font-size: 11px; padding: 2px 6px; }
+            .feedback { font-size: 14px; min-height: 28px; }
+            .subtitle { font-size: 11px; margin-bottom: 8px; }
+            .level-selector, .multiplayer-controls { gap: 4px; margin-bottom: 8px; }
+            .progress-bar { height: 3px; margin-bottom: 8px; }
+            .game-over .final-label { font-size: 12px; }
+            .chart-container { padding: 8px 6px 6px; margin: 8px 0 10px; }
+            .chart-container h3 { font-size: 12px; margin-bottom: 6px; }
+            .leaderboard-section { padding: 8px 10px; margin: 8px 0; }
+            .leaderboard-section h3 { font-size: 12px; }
+            .btn-group { gap: 6px; }
+            .btn-reset-bottom { margin-top: 8px; }
+            .install-banner { padding: 8px 12px; border-radius: 10px; }
+            .install-banner .install-text { font-size: 11px; }
+            .install-banner .install-btn { font-size: 11px; padding: 4px 12px; }
+        }
+
+        @media (max-width: 380px) {
+            .game-container { padding: 10px 8px; border-radius: 16px; }
+            .options-grid { grid-template-columns: 1fr 1fr; gap: 4px; }
+            .option-btn { font-size: 16px; min-height: 42px; padding: 6px 2px; }
+            .question-text { font-size: 22px; }
+            .header-row h1 { font-size: 16px; }
+            .header-btn { font-size: 10px; padding: 3px 8px; min-height: 26px; }
+            .top-bar .item { font-size: 10px; }
+            .top-bar .item .value { font-size: 12px; min-width: 16px; }
+            .player-score-item .pscore { font-size: 18px; }
+            .game-over .final-score { font-size: 36px; }
+            .game-over h2 { font-size: 20px; }
+            .stat-card .num { font-size: 16px; }
+            .chart-bars { height: 60px; }
+            .chart-bar { max-width: 22px; }
+            .next-btn { font-size: 12px; padding: 8px 16px; min-width: 80px; }
+        }
+
+        @media (max-height: 500px) and (orientation: landscape) {
+            .game-container { padding: 10px 14px; max-width: 90%; }
+            .question-area { padding: 10px 16px; margin-bottom: 8px; }
+            .question-text { font-size: clamp(20px, 5vh, 30px); }
+            .options-grid { gap: 6px; }
+            .option-btn { min-height: 36px; font-size: clamp(14px, 3vh, 18px); padding: 4px 6px; }
+            .top-bar { padding: 4px 10px; margin-bottom: 6px; }
+            .top-bar .item { font-size: 10px; }
+            .top-bar .item .value { font-size: 13px; }
+            .header-row h1 { font-size: 16px; }
+            .level-selector, .multiplayer-controls { margin-bottom: 6px; }
+            .level-btn, .mp-btn { font-size: 9px; padding: 2px 8px; min-height: 22px; }
+            .player-scores { padding: 2px 8px; margin-bottom: 6px; gap: 10px; }
+            .player-score-item .pscore { font-size: 16px; }
+            .feedback { font-size: 13px; min-height: 24px; margin-bottom: 4px; }
+            .next-btn { font-size: 13px; padding: 6px 16px; min-width: 80px; }
+            .progress-bar { height: 2px; margin-bottom: 6px; }
+            .chart-bars { height: 50px; }
+            .stats-grid { gap: 4px; margin: 6px 0; }
+            .stat-card { padding: 4px 2px; }
+            .stat-card .num { font-size: 14px; }
+            .game-over .final-score { font-size: 30px; }
+            .game-over h2 { font-size: 18px; }
+        }
+
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .game-container { max-width: 500px; padding: 28px 24px; }
+            .option-btn { min-height: 64px; font-size: 26px; }
+            .question-text { font-size: 38px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+        }
+
+        /* ============================================
+                   PWA SPLASH SCREEN
+                   ============================================ */
+        @media (display-mode: standalone) {
+            body {
+                padding: 16px;
+                background: var(--bg-primary);
+            }
+            .game-container {
+                border-radius: 32px;
+                box-shadow: 0 30px 60px var(--shadow-color);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="game-container" id="app">
+
+        <!-- ===== PWA INSTALL BANNER ===== -->
+        <div class="install-banner" id="installBanner">
+            <div class="install-text">
+                <i class="fas fa-download"></i> Install aplikasi untuk pengalaman lebih baik!
+            </div>
+            <div>
+                <button class="install-btn" id="installBtn">📱 Install</button>
+                <button class="install-close" id="installClose">&times;</button>
+            </div>
+        </div>
+
+        <!-- ===== HEADER ===== -->
+        <div class="header-row">
+            <h1>🧮 Math Challenge</h1>
+            <div class="header-actions">
+                <button class="header-btn music-on" id="musicToggle" title="Musik latar">
+                    <i class="fas fa-music"></i> <span id="musicLabel">On</span>
+                </button>
+                <button class="header-btn" id="themeToggle" title="Ganti tema">
+                    <i class="fas fa-moon"></i> <span id="themeLabel">Gelap</span>
+                </button>
+            </div>
+        </div>
+        <p class="subtitle" id="gameSubtitle">Level: Mudah • 10 soal • 20s</p>
+
+        <!-- ===== LEVEL SELECTOR ===== -->
+        <div class="level-selector" id="levelSelector">
+            <button class="level-btn active" data-level="easy">🌱 Mudah</button>
+            <button class="level-btn" data-level="medium">🔥 Sedang</button>
+            <button class="level-btn" data-level="hard">💪 Sulit</button>
+            <button class="level-btn" data-level="expert">🧠 Expert</button>
+        </div>
+
+        <!-- ===== MULTIPLAYER CONTROLS ===== -->
+        <div class="multiplayer-controls">
+            <button class="mp-btn active" id="singleModeBtn" data-mode="single">
+                <i class="fas fa-user"></i> Single
+            </button>
+            <button class="mp-btn" id="multiModeBtn" data-mode="multi">
+                <i class="fas fa-users"></i> Multi (2P)
+            </button>
+        </div>
+
+        <!-- ===== PLAYER SCORES ===== -->
+        <div class="player-scores" id="playerScores">
+            <div class="player-score-item active-turn" id="p1Score">
+                <div class="pname"><i class="fas fa-user" style="color:#4fc3f7;"></i> P1</div>
+                <div class="pscore p1-color" id="p1ScoreValue">0</div>
+            </div>
+            <div class="player-score-item" id="p2Score">
+                <div class="pname"><i class="fas fa-user" style="color:#ff8a65;"></i> P2</div>
+                <div class="pscore p2-color" id="p2ScoreValue">0</div>
+            </div>
+        </div>
+
+        <!-- ===== TOP BAR ===== -->
+        <div class="top-bar">
+            <div class="item">⭐ <span class="value gold" id="scoreDisplay">0</span></div>
+            <div class="item">⏱️ <span class="value" id="timerDisplay">20</span>s</div>
+            <div class="item">📊 <span class="value" id="questionCounter">1/10</span></div>
+        </div>
+
+        <!-- ===== PROGRESS ===== -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <!-- ===== GAME AREA ===== -->
+        <div id="gameArea">
+            <div class="question-area">
+                <div class="question-text" id="questionText">8 + 3 = ?</div>
+                <div class="question-number" id="questionNumber">Soal 1 dari 10</div>
+            </div>
+
+            <div class="options-grid" id="optionsContainer">
+                <button class="option-btn" data-index="0"><span class="shortcut">1</span> 11</button>
+                <button class="option-btn" data-index="1"><span class="shortcut">2</span> 10</button>
+                <button class="option-btn" data-index="2"><span class="shortcut">3</span> 12</button>
+                <button class="option-btn" data-index="3"><span class="shortcut">4</span> 9</button>
+            </div>
+
+            <div class="feedback" id="feedback"></div>
+            <button class="next-btn" id="nextBtn">Soal Berikutnya →</button>
+        </div>
+
+        <!-- ===== GAME OVER ===== -->
+        <div class="game-over" id="gameOver">
+            <h2 id="gameOverTitle">🏆 Selesai!</h2>
+            <div class="final-score" id="finalScore">0</div>
+            <div class="final-label" id="finalScoreLabel">skor akhir</div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="num green" id="statCorrect">0</div>
+                    <div class="label">✅ Benar</div>
+                </div>
+                <div class="stat-card">
+                    <div class="num red" id="statWrong">0</div>
+                    <div class="label">❌ Salah</div>
+                </div>
+                <div class="stat-card">
+                    <div class="num gold" id="statAccuracy">0%</div>
+                    <div class="label">🎯 Akurasi</div>
+                </div>
+                <div class="stat-card">
+                    <div class="num blue" id="statStreak">0</div>
+                    <div class="label">🔥 Streak</div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h3><i class="fas fa-chart-bar"></i> Grafik Performa</h3>
+                <div class="chart-bars" id="chartBars">
+                    <div style="color:var(--text-muted); font-size:13px; padding:20px; text-align:center;">Belum ada data</div>
+                </div>
+            </div>
+
+            <div class="leaderboard-section">
+                <h3>🏅 Leaderboard</h3>
+                <div class="lb-list" id="leaderboardList">
+                    <div class="lb-item"><span class="rank">1.</span> <span>Belum ada data</span> <span class="lb-score">0</span></div>
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <button class="btn-primary" onclick="restartGame()">🔄 Main Lagi</button>
+                <button class="btn-secondary" onclick="clearLeaderboard()">🗑️ Reset LB</button>
+            </div>
+        </div>
+
+        <div class="btn-reset-bottom">
+            <button class="btn-secondary" onclick="restartGame()">🔄 Reset Game</button>
+        </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- ===== JAVASCRIPT ===== -->
+    <!-- ================================================================= -->
+    <script>
+        // =============================================
+        // 1. PWA INSTALL
+        // =============================================
+        let deferredPrompt = null;
+
+        // Tampilkan banner jika bisa install
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            document.getElementById('installBanner').classList.add('show');
+        });
+
+        // Install button
+        document.getElementById('installBtn').addEventListener('click', async () => {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                const result = await deferredPrompt.userChoice;
+                if (result.outcome === 'accepted') {
+                    document.getElementById('installBanner').classList.remove('show');
+                }
+                deferredPrompt = null;
+            }
+        });
+
+        // Close banner
+        document.getElementById('installClose').addEventListener('click', () => {
+            document.getElementById('installBanner').classList.remove('show');
+        });
+
+        // Sembunyikan banner jika sudah terinstall
+        window.addEventListener('appinstalled', () => {
+            document.getElementById('installBanner').classList.remove('show');
+        });
+
+        // =============================================
+        // 2. AUDIO (Web Audio API)
+        // =============================================
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        let audioCtx;
+        let isMusicPlaying = false;
+        let musicInterval = null;
+
+        function initAudio() {
+            if (!audioCtx) {
+                audioCtx = new AudioCtx();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        function playBeep(freq, duration, type = 'sine', vol = 0.3) {
+            try {
+                initAudio();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = type;
+                osc.frequency.value = freq;
+                gain.gain.value = vol;
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + duration);
+            } catch (e) { /* silent */ }
+        }
+
+        function soundCorrect() { playBeep(880, 0.12);
+            setTimeout(() => playBeep(1100, 0.12), 120); }
+
+        function soundWrong() { playBeep(300, 0.25, 'sawtooth', 0.2); }
+
+        function soundTimeout() { playBeep(200, 0.3, 'square', 0.15);
+            setTimeout(() => playBeep(150, 0.3, 'square', 0.15), 250); }
+
+        function soundGameOver() { playBeep(523, 0.15);
+            setTimeout(() => playBeep(659, 0.15), 150);
+            setTimeout(() => playBeep(784, 0.25), 300); }
+
+        function soundClick() { playBeep(600, 0.06, 'sine', 0.15); }
+
+        // =============================================
+        // 3. MUSIC
+        // =============================================
+        function startMusic() {
+            try {
+                initAudio();
+                if (isMusicPlaying) return;
+                if (audioCtx.state !== 'running') {
+                    audioCtx.resume();
+                }
+
+                const notes = [523, 659, 784, 659, 523, 587, 659, 784];
+                let noteIndex = 0;
+                const tempo = 300;
+
+                isMusicPlaying = true;
+                document.getElementById('musicToggle').classList.add('music-on');
+                document.getElementById('musicLabel').textContent = 'On';
+
+                function playNextNote() {
+                    if (!isMusicPlaying) return;
+                    try {
+                        const freq = notes[noteIndex % notes.length];
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = 'sine';
+                        osc.frequency.value = freq;
+                        gain.gain.value = 0.06;
+                        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.15);
+                        osc.connect(gain);
+                        gain.connect(audioCtx.destination);
+                        osc.start();
+                        osc.stop(audioCtx.currentTime + 0.15);
+                        noteIndex++;
+                    } catch (e) { /* silent */ }
+                }
+
+                playNextNote();
+                musicInterval = setInterval(playNextNote, tempo);
+            } catch (e) { /* silent */ }
+        }
+
+        function stopMusic() {
+            isMusicPlaying = false;
+            if (musicInterval) {
+                clearInterval(musicInterval);
+                musicInterval = null;
+            }
+            document.getElementById('musicToggle').classList.remove('music-on');
+            document.getElementById('musicLabel').textContent = 'Off';
+        }
+
+        function toggleMusic() {
+            initAudio();
+            if (isMusicPlaying) {
+                stopMusic();
+            } else {
+                startMusic();
+            }
+        }
+
+        // =============================================
+        // 4. THEME TOGGLE
+        // =============================================
+        let currentTheme = 'dark';
+
+        function toggleTheme() {
+            const html = document.documentElement;
+            const btn = document.getElementById('themeToggle');
+            const label = document.getElementById('themeLabel');
+            const icon = btn.querySelector('i');
+
+            if (currentTheme === 'dark') {
+                html.setAttribute('data-theme', 'light');
+                currentTheme = 'light';
+                label.textContent = 'Terang';
+                icon.className = 'fas fa-sun';
+                document.querySelector('meta[name="theme-color"]').content = '#f0f2f8';
+            } else {
+                html.removeAttribute('data-theme');
+                currentTheme = 'dark';
+                label.textContent = 'Gelap';
+                icon.className = 'fas fa-moon';
+                document.querySelector('meta[name="theme-color"]').content = '#0f0c29';
+            }
+            localStorage.setItem('mathTheme', currentTheme);
+        }
+
+        const savedTheme = localStorage.getItem('mathTheme');
+        if (savedTheme === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+            currentTheme = 'light';
+            document.getElementById('themeLabel').textContent = 'Terang';
+            document.querySelector('#themeToggle i').className = 'fas fa-sun';
+            document.querySelector('meta[name="theme-color"]').content = '#f0f2f8';
+        }
+
+        // =============================================
+        // 5. LEADERBOARD
+        // =============================================
+        function getLeaderboard() {
+            try { return JSON.parse(localStorage.getItem('mathLeaderboard')) || []; } catch { return []; }
+        }
+
+        function saveLeaderboard(entry) {
+            const lb = getLeaderboard();
+            lb.push(entry);
+            lb.sort((a, b) => b.score - a.score);
+            if (lb.length > 10) lb.pop();
+            localStorage.setItem('mathLeaderboard', JSON.stringify(lb));
+        }
+
+        function renderLeaderboard() {
+            const lb = getLeaderboard();
+            const container = document.getElementById('leaderboardList');
+            if (lb.length === 0) {
+                container.innerHTML =
+                    `<div class="lb-item"><span class="rank">—</span> <span>Belum ada data</span> <span class="lb-score">0</span></div>`;
+                return;
+            }
+            container.innerHTML = lb.map((item, i) =>
+                `<div class="lb-item">
+                            <span class="rank">${i+1}.</span>
+                            <span>${item.name || 'Pemain'}</span>
+                            <span class="lb-score">${item.score}</span>
+                        </div>`
+            ).join('');
+        }
+
+        function clearLeaderboard() {
+            if (confirm('Hapus semua data leaderboard?')) {
+                localStorage.removeItem('mathLeaderboard');
+                renderLeaderboard();
+            }
+        }
+
+        // =============================================
+        // 6. GAME STATE
+        // =============================================
+        const state = {
+            score: 0,
+            currentQuestion: 0,
+            totalQuestions: 10,
+            questions: [],
+            isAnswered: false,
+            correctAnswer: 0,
+            timer: 20,
+            timerInterval: null,
+            isGameOver: false,
+            correctCount: 0,
+            wrongCount: 0,
+            timeoutCount: 0,
+            totalAnswered: 0,
+            currentStreak: 0,
+            bestStreak: 0,
+            chartData: [],
+            level: 'easy',
+            mode: 'single',
+            p1Score: 0,
+            p2Score: 0,
+            currentPlayer: 1,
+            p1Correct: 0,
+            p2Correct: 0,
+            p1Wrong: 0,
+            p2Wrong: 0,
+            p1Timeout: 0,
+            p2Timeout: 0,
+            isMultiplayer: false,
+            multiQuestions: [],
+            multiCurrent: 0,
+            totalMultiQuestions: 10,
+            p1Chart: [],
+            p2Chart: [],
+        };
+
+        // =============================================
+        // 7. LEVEL CONFIG
+        // =============================================
+        function getLevelConfig(level) {
+            const configs = {
+                easy: { total: 10, timer: 20, ops: ['+', '-'], maxNum: 20, label: 'Mudah' },
+                medium: { total: 10, timer: 15, ops: ['+', '-', '×'], maxNum: 20, label: 'Sedang' },
+                hard: { total: 12, timer: 12, ops: ['+', '-', '×'], maxNum: 30, label: 'Sulit' },
+                expert: { total: 12, timer: 10, ops: ['+', '-', '×', '÷'], maxNum: 40, label: 'Expert' },
+            };
+            return configs[level] || configs.easy;
+        }
+
+        // =============================================
+        // 8. GENERATE SOAL
+        // =============================================
+        function generateQuestions(level) {
+            const config = getLevelConfig(level);
+            const ops = config.ops;
+            const maxNum = config.maxNum;
+            const count = config.total;
+            const questions = [];
+
+            for (let i = 0; i < count; i++) {
+                let a, b, op, result;
+                op = ops[Math.floor(Math.random() * ops.length)];
+
+                switch (op) {
+                    case '+':
+                        a = Math.floor(Math.random() * maxNum) + 1;
+                        b = Math.floor(Math.random() * maxNum) + 1;
+                        result = a + b;
+                        break;
+                    case '-':
+                        a = Math.floor(Math.random() * maxNum) + 10;
+                        b = Math.floor(Math.random() * maxNum) + 1;
+                        if (b > a)[a, b] = [b, a];
+                        result = a - b;
+                        break;
+                    case '×':
+                        a = Math.floor(Math.random() * Math.min(maxNum / 2, 10)) + 1;
+                        b = Math.floor(Math.random() * Math.min(maxNum / 2, 10)) + 1;
+                        result = a * b;
+                        break;
+                    case '÷':
+                        b = Math.floor(Math.random() * 10) + 1;
+                        result = Math.floor(Math.random() * 10) + 1;
+                        a = b * result;
+                        break;
+                }
+
+                let options = new Set();
+                options.add(result);
+                while (options.size < 4) {
+                    let offset = Math.floor(Math.random() * Math.max(5, Math.floor(maxNum / 4))) + 1;
+                    let wrong = result + (Math.random() > 0.5 ? offset : -offset);
+                    if (wrong >= 0) options.add(wrong);
+                }
+                let optionsArray = Array.from(options);
+                for (let j = optionsArray.length - 1; j > 0; j--) {
+                    const k = Math.floor(Math.random() * (j + 1));
+                    [optionsArray[j], optionsArray[k]] = [optionsArray[k], optionsArray[j]];
+                }
+
+                questions.push({
+                    a,
+                    b,
+                    op,
+                    text: `${a} ${op} ${b} = ?`,
+                    answer: result,
+                    options: optionsArray
+                });
+            }
+            return questions;
+        }
+
+        // =============================================
+        // 9. LOAD SOAL
+        // =============================================
+        function loadQuestion(index) {
+            const q = state.questions[index];
+            if (!q) return;
+
+            clearInterval(state.timerInterval);
+            const config = getLevelConfig(state.level);
+            state.timer = config.timer;
+            state.isAnswered = false;
+
+            document.getElementById('timerDisplay').textContent = state.timer;
+            document.getElementById('timerDisplay').className = 'value';
+
+            document.getElementById('questionText').textContent = q.text;
+            document.getElementById('questionNumber').textContent = `Soal ${index+1} dari ${state.totalQuestions}`;
+
+            const btns = document.querySelectorAll('.option-btn');
+            btns.forEach((btn, i) => {
+                btn.textContent = q.options[i] || '?';
+                btn.className = 'option-btn';
+                btn.disabled = false;
+            });
+            state.correctAnswer = q.answer;
+
+            document.getElementById('feedback').textContent = '';
+            document.getElementById('feedback').className = 'feedback';
+            document.getElementById('nextBtn').className = 'next-btn';
+
+            const progress = (index / state.totalQuestions) * 100;
+            document.getElementById('progressFill').style.width = progress + '%';
+            document.getElementById('questionCounter').textContent = `${index+1}/${state.totalQuestions}`;
+
+            document.getElementById('gameOver').classList.remove('show');
+            document.getElementById('gameArea').style.display = 'block';
+
+            state.timerInterval = setInterval(() => {
+                state.timer--;
+                document.getElementById('timerDisplay').textContent = state.timer;
+                if (state.timer <= 5) {
+                    document.getElementById('timerDisplay').className = 'value timer-warning';
+                }
+                if (state.timer <= 0) {
+                    clearInterval(state.timerInterval);
+                    handleTimeout();
+                }
+            }, 1000);
+
+            updatePlayerTurn();
+        }
+
+        function loadMultiQuestion(index) {
+            const q = state.multiQuestions[index];
+            if (!q) return;
+
+            clearInterval(state.timerInterval);
+            const config = getLevelConfig(state.level);
+            state.timer = config.timer;
+            state.isAnswered = false;
+
+            document.getElementById('timerDisplay').textContent = state.timer;
+            document.getElementById('timerDisplay').className = 'value';
+
+            document.getElementById('questionText').textContent = q.text;
+            document.getElementById('questionNumber').textContent =
+                `Soal ${index+1} dari ${state.totalMultiQuestions} • P${state.currentPlayer}`;
+
+            const btns = document.querySelectorAll('.option-btn');
+            btns.forEach((btn, i) => {
+                btn.textContent = q.options[i] || '?';
+                btn.className = 'option-btn';
+                btn.disabled = false;
+            });
+            state.correctAnswer = q.answer;
+
+            document.getElementById('feedback').textContent = '';
+            document.getElementById('feedback').className = 'feedback';
+            document.getElementById('nextBtn').className = 'next-btn';
+
+            const progress = (index / state.totalMultiQuestions) * 100;
+            document.getElementById('progressFill').style.width = progress + '%';
+            document.getElementById('questionCounter').textContent = `${index+1}/${state.totalMultiQuestions}`;
+
+            document.getElementById('gameOver').classList.remove('show');
+            document.getElementById('gameArea').style.display = 'block';
+
+            state.timerInterval = setInterval(() => {
+                state.timer--;
+                document.getElementById('timerDisplay').textContent = state.timer;
+                if (state.timer <= 5) {
+                    document.getElementById('timerDisplay').className = 'value timer-warning';
+                }
+                if (state.timer <= 0) {
+                    clearInterval(state.timerInterval);
+                    handleMultiTimeout();
+                }
+            }, 1000);
+
+            updatePlayerTurn();
+        }
+
+        // =============================================
+        // 10. HANDLE TIMEOUT
+        // =============================================
+        function handleTimeout() {
+            if (state.isAnswered) return;
+            state.isAnswered = true;
+            state.timeoutCount++;
+            state.totalAnswered++;
+            state.currentStreak = 0;
+            state.chartData.push({ result: 'timeout' });
+
+            soundTimeout();
+
+            const feedback = document.getElementById('feedback');
+            feedback.textContent = `⏰ Waktu habis! Jawaban: ${state.correctAnswer}`;
+            feedback.className = 'feedback timeout';
+
+            document.querySelectorAll('.option-btn').forEach(b => {
+                b.classList.add('disabled');
+                if (parseInt(b.textContent) === state.correctAnswer) {
+                    b.classList.add('reveal-correct');
+                }
+            });
+
+            showNextButton();
+        }
+
+        function handleMultiTimeout() {
+            if (state.isAnswered) return;
+            state.isAnswered = true;
+
+            const player = state.currentPlayer;
+            if (player === 1) {
+                state.p1Timeout++;
+                state.p1Chart.push({ result: 'timeout' });
+            } else {
+                state.p2Timeout++;
+                state.p2Chart.push({ result: 'timeout' });
+            }
+
+            soundTimeout();
+
+            const feedback = document.getElementById('feedback');
+            feedback.textContent = `⏰ P${player} kehabisan waktu! Jawaban: ${state.correctAnswer}`;
+            feedback.className = 'feedback timeout';
+
+            document.querySelectorAll('.option-btn').forEach(b => {
+                b.classList.add('disabled');
+                if (parseInt(b.textContent) === state.correctAnswer) {
+                    b.classList.add('reveal-correct');
+                }
+            });
+
+            showNextButton();
+        }
+
+        // =============================================
+        // 11. CEK JAWABAN
+        // =============================================
+        function checkAnswer(selectedValue, btnElement) {
+            if (state.isAnswered || state.isGameOver) return;
+            clearInterval(state.timerInterval);
+            state.isAnswered = true;
+            state.totalAnswered++;
+
+            const isCorrect = selectedValue === state.correctAnswer;
+
+            document.querySelectorAll('.option-btn').forEach(b => b.classList.add('disabled'));
+
+            if (state.isMultiplayer) {
+                handleMultiAnswer(isCorrect, btnElement);
+                return;
+            }
+
+            const feedback = document.getElementById('feedback');
+
+            if (isCorrect) {
+                state.score += 10;
+                state.correctCount++;
+                state.currentStreak++;
+                if (state.currentStreak > state.bestStreak) state.bestStreak = state.currentStreak;
+                state.chartData.push({ result: 'correct' });
+                document.getElementById('scoreDisplay').textContent = state.score;
+                btnElement.classList.add('correct');
+                feedback.textContent = '✅ Benar! +10 poin';
+                feedback.className = 'feedback correct';
+                soundCorrect();
+            } else {
+                state.wrongCount++;
+                state.currentStreak = 0;
+                state.chartData.push({ result: 'wrong' });
+                btnElement.classList.add('wrong');
+                document.querySelectorAll('.option-btn').forEach(b => {
+                    if (parseInt(b.textContent) === state.correctAnswer) {
+                        b.classList.add('correct');
+                    }
+                });
+                feedback.textContent = `❌ Salah! Jawaban: ${state.correctAnswer}`;
+                feedback.className = 'feedback wrong';
+                soundWrong();
+            }
+
+            showNextButton();
+        }
+
+        function handleMultiAnswer(isCorrect, btnElement) {
+            const player = state.currentPlayer;
+            const feedback = document.getElementById('feedback');
+
+            if (isCorrect) {
+                if (player === 1) {
+                    state.p1Score += 10;
+                    state.p1Correct++;
+                    state.p1Chart.push({ result: 'correct' });
+                    document.getElementById('p1ScoreValue').textContent = state.p1Score;
+                } else {
+                    state.p2Score += 10;
+                    state.p2Correct++;
+                    state.p2Chart.push({ result: 'correct' });
+                    document.getElementById('p2ScoreValue').textContent = state.p2Score;
+                }
+                btnElement.classList.add('correct');
+                feedback.textContent = `✅ P${player} benar! +10 poin`;
+                feedback.className = 'feedback correct';
+                soundCorrect();
+            } else {
+                if (player === 1) {
+                    state.p1Wrong++;
+                    state.p1Chart.push({ result: 'wrong' });
+                } else {
+                    state.p2Wrong++;
+                    state.p2Chart.push({ result: 'wrong' });
+                }
+                btnElement.classList.add('wrong');
+                document.querySelectorAll('.option-btn').forEach(b => {
+                    if (parseInt(b.textContent) === state.correctAnswer) {
+                        b.classList.add('correct');
+                    }
+                });
+                feedback.textContent = `❌ P${player} salah! Jawaban: ${state.correctAnswer}`;
+                feedback.className = 'feedback wrong';
+                soundWrong();
+            }
+
+            showNextButton();
+        }
+
+        // =============================================
+        // 12. NEXT
+        // =============================================
+        function showNextButton() {
+            const nextBtn = document.getElementById('nextBtn');
+            const isLast = state.isMultiplayer ?
+                state.multiCurrent >= state.totalMultiQuestions - 1 :
+                state.currentQuestion >= state.totalQuestions - 1;
+            nextBtn.textContent = isLast ? '🏆 Lihat Hasil' : 'Soal Berikutnya →';
+            nextBtn.classList.add('show');
+        }
+
+        function nextQuestion() {
+            soundClick();
+
+            if (state.isMultiplayer) {
+                state.currentPlayer = state.currentPlayer === 1 ? 2 : 1;
+                state.multiCurrent++;
+                if (state.multiCurrent >= state.totalMultiQuestions) {
+                    endMultiGame();
+                    return;
+                }
+                loadMultiQuestion(state.multiCurrent);
+                return;
+            }
+
+            state.currentQuestion++;
+            if (state.currentQuestion >= state.totalQuestions) {
+                endGame();
+                return;
+            }
+            loadQuestion(state.currentQuestion);
+        }
+
+        // =============================================
+        // 13. END GAME
+        // =============================================
+        function endGame() {
+            state.isGameOver = true;
+            clearInterval(state.timerInterval);
+            soundGameOver();
+
+            document.getElementById('gameArea').style.display = 'none';
+            document.getElementById('gameOver').classList.add('show');
+
+            document.getElementById('finalScore').textContent = state.score;
+            document.getElementById('statCorrect').textContent = state.correctCount;
+            document.getElementById('statWrong').textContent = state.wrongCount + state.timeoutCount;
+            const totalAttempt = state.correctCount + state.wrongCount + state.timeoutCount;
+            const accuracy = totalAttempt > 0 ? Math.round((state.correctCount / totalAttempt) * 100) : 0;
+            document.getElementById('statAccuracy').textContent = accuracy + '%';
+            document.getElementById('statStreak').textContent = state.bestStreak;
+
+            renderChart(state.chartData);
+
+            const name = prompt('Masukkan nama untuk leaderboard:', 'Pemain') || 'Pemain';
+            saveLeaderboard({ name, score: state.score });
+            renderLeaderboard();
+
+            document.getElementById('progressFill').style.width = '100%';
+
+            let rating = '💪 Terus belajar!';
+            if (state.score >= 90) rating = '🏅 Luar biasa!';
+            else if (state.score >= 70) rating = '🌟 Bagus sekali!';
+            else if (state.score >= 50) rating = '👍 Lumayan!';
+            const p = document.querySelector('#gameOver p');
+            if (p) p.textContent = rating;
+            document.getElementById('gameOverTitle').textContent = '🏆 Selesai!';
+            document.getElementById('finalScoreLabel').textContent = 'skor akhir';
+        }
+
+        function endMultiGame() {
+            state.isGameOver = true;
+            clearInterval(state.timerInterval);
+            soundGameOver();
+
+            document.getElementById('gameArea').style.display = 'none';
+            document.getElementById('gameOver').classList.add('show');
+
+            const totalP1 = state.p1Correct + state.p1Wrong + state.p1Timeout;
+            const totalP2 = state.p2Correct + state.p2Wrong + state.p2Timeout;
+            const accP1 = totalP1 > 0 ? Math.round((state.p1Correct / totalP1) * 100) : 0;
+            const accP2 = totalP2 > 0 ? Math.round((state.p2Correct / totalP2) * 100) : 0;
+
+            let winner = '';
+            if (state.p1Score > state.p2Score) winner = '🏆 Pemain 1 MENANG!';
+            else if (state.p2Score > state.p1Score) winner = '🏆 Pemain 2 MENANG!';
+            else winner = '🤝 Seri!';
+
+            document.getElementById('finalScore').textContent = `${state.p1Score} vs ${state.p2Score}`;
+            document.getElementById('statCorrect').textContent = `${state.p1Correct} / ${state.p2Correct}`;
+            document.getElementById('statWrong').textContent = `${state.p1Wrong+state.p1Timeout} / ${state.p2Wrong+state.p2Timeout}`;
+            document.getElementById('statAccuracy').textContent = `${accP1}% / ${accP2}%`;
+            document.getElementById('statStreak').textContent = '—';
+
+            const combined = [...state.p1Chart, ...state.p2Chart];
+            renderChart(combined);
+
+            const name = prompt('Masukkan nama untuk leaderboard:', 'MultiPlayer') || 'MultiPlayer';
+            const finalScore = Math.max(state.p1Score, state.p2Score);
+            saveLeaderboard({ name: `${name} (MP)`, score: finalScore });
+            renderLeaderboard();
+
+            document.getElementById('progressFill').style.width = '100%';
+            document.getElementById('gameOverTitle').textContent = winner;
+            document.getElementById('finalScoreLabel').textContent = 'Skor P1 vs P2';
+            const p = document.querySelector('#gameOver p');
+            if (p) p.textContent =
+                `✅ Benar: ${state.p1Correct+state.p2Correct} | ❌ Salah: ${state.p1Wrong+state.p2Wrong}`;
+        }
+
+        // =============================================
+        // 14. CHART
+        // =============================================
+        function renderChart(data) {
+            const container = document.getElementById('chartBars');
+            if (!data || data.length === 0) {
+                container.innerHTML =
+                    `<div style="color:var(--text-muted); font-size:13px; padding:16px; text-align:center;">Belum ada data</div>`;
+                return;
+            }
+
+            const displayData = data.slice(-10);
+            const correctCount = displayData.filter(d => d.result === 'correct').length;
+            const wrongCount = displayData.filter(d => d.result === 'wrong').length;
+            const timeoutCount = displayData.filter(d => d.result === 'timeout').length;
+            const max = Math.max(1, correctCount, wrongCount, timeoutCount);
+            const barHeight = 100;
+
+            container.innerHTML = `
+                        <div class="chart-bar-wrapper">
+                            <div class="chart-value">${correctCount}</div>
+                            <div class="chart-bar correct-bar" style="height:${(correctCount/max)*barHeight}%;"></div>
+                            <div class="chart-label">✅</div>
+                        </div>
+                        <div class="chart-bar-wrapper">
+                            <div class="chart-value">${wrongCount}</div>
+                            <div class="chart-bar wrong-bar" style="height:${(wrongCount/max)*barHeight}%;"></div>
+                            <div class="chart-label">❌</div>
+                        </div>
+                        <div class="chart-bar-wrapper">
+                            <div class="chart-value">${timeoutCount}</div>
+                            <div class="chart-bar timeout-bar" style="height:${(timeoutCount/max)*barHeight}%;"></div>
+                            <div class="chart-label">⏰</div>
+                        </div>
+                    `;
+        }
+
+        // =============================================
+        // 15. PLAYER TURN
+        // =============================================
+        function updatePlayerTurn() {
+            const scores = document.getElementById('playerScores');
+            if (!state.isMultiplayer) {
+                scores.classList.remove('show');
+                return;
+            }
+            scores.classList.add('show');
+
+            const p1 = document.getElementById('p1Score');
+            const p2 = document.getElementById('p2Score');
+            p1.classList.remove('active-turn');
+            p2.classList.remove('active-turn');
+
+            if (state.currentPlayer === 1) {
+                p1.classList.add('active-turn');
+            } else {
+                p2.classList.add('active-turn');
+            }
+        }
+
+        // =============================================
+        // 16. RESTART
+        // =============================================
+        function restartGame() {
+            soundClick();
+            clearInterval(state.timerInterval);
+
+            state.isGameOver = false;
+            state.isAnswered = false;
+            state.currentQuestion = 0;
+            state.multiCurrent = 0;
+            state.currentPlayer = 1;
+            state.score = 0;
+            state.p1Score = 0;
+            state.p2Score = 0;
+            state.correctCount = 0;
+            state.wrongCount = 0;
+            state.timeoutCount = 0;
+            state.totalAnswered = 0;
+            state.currentStreak = 0;
+            state.bestStreak = 0;
+            state.chartData = [];
+            state.p1Chart = [];
+            state.p2Chart = [];
+            state.p1Correct = 0;
+            state.p2Correct = 0;
+            state.p1Wrong = 0;
+            state.p2Wrong = 0;
+            state.p1Timeout = 0;
+            state.p2Timeout = 0;
+
+            document.getElementById('scoreDisplay').textContent = '0';
+            document.getElementById('p1ScoreValue').textContent = '0';
+            document.getElementById('p2ScoreValue').textContent = '0';
+            const config = getLevelConfig(state.level);
+            document.getElementById('timerDisplay').textContent = config.timer;
+            document.getElementById('timerDisplay').className = 'value';
+
+            document.getElementById('gameOver').classList.remove('show');
+            document.getElementById('gameArea').style.display = 'block';
+
+            if (state.isMultiplayer) {
+                state.multiQuestions = generateQuestions(state.level);
+                state.totalMultiQuestions = state.multiQuestions.length;
+                loadMultiQuestion(0);
+            } else {
+                state.questions = generateQuestions(state.level);
+                state.totalQuestions = state.questions.length;
+                loadQuestion(0);
+            }
+            renderLeaderboard();
+        }
+
+        // =============================================
+        // 17. LEVEL & MODE
+        // =============================================
+        function setLevel(level) {
+            soundClick();
+            state.level = level;
+            document.querySelectorAll('.level-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.level === level);
+            });
+            const config = getLevelConfig(level);
+            document.getElementById('gameSubtitle').textContent =
+                state.isMultiplayer ?
+                `👥 Multiplayer • ${config.label} • ${config.total} soal • ${config.timer}s` :
+                `Level: ${config.label} • ${config.total} soal • ${config.timer}s`;
+            restartGame();
+        }
+
+        function setMode(mode) {
+            soundClick();
+            state.isMultiplayer = (mode === 'multi');
+            state.mode = mode;
+
+            document.getElementById('singleModeBtn').classList.toggle('active', mode === 'single');
+            document.getElementById('multiModeBtn').classList.toggle('active', mode === 'multi');
+
+            const config = getLevelConfig(state.level);
+            if (mode === 'multi') {
+                document.getElementById('gameSubtitle').textContent =
+                    `👥 Multiplayer • Giliran bergantian • ${config.label}`;
+            } else {
+                document.getElementById('gameSubtitle').textContent =
+                    `Level: ${config.label} • ${config.total} soal • ${config.timer}s`;
+            }
+            restartGame();
+        }
+
+        // =============================================
+        // 18. EVENT LISTENERS
+        // =============================================
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('themeToggle').addEventListener('click', toggleTheme);
+            document.getElementById('musicToggle').addEventListener('click', toggleMusic);
+
+            document.querySelectorAll('.level-btn').forEach(btn => {
+                btn.addEventListener('click', () => setLevel(btn.dataset.level));
+            });
+
+            document.getElementById('singleModeBtn').addEventListener('click', () => setMode('single'));
+            document.getElementById('multiModeBtn').addEventListener('click', () => setMode('multi'));
+
+            document.querySelectorAll('.option-btn').forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    const value = parseInt(this.textContent);
+                    checkAnswer(value, this);
+                });
+                btn.addEventListener('touchstart', function() {
+                    if (!this.classList.contains('disabled')) {
+                        this.style.transform = 'scale(0.94)';
+                    }
+                }, { passive: true });
+                btn.addEventListener('touchend', function() {
+                    this.style.transform = '';
+                }, { passive: true });
+            });
+
+            document.getElementById('nextBtn').addEventListener('click', nextQuestion);
+
+            document.addEventListener('keydown', (e) => {
+                const num = parseInt(e.key);
+                if (num >= 1 && num <= 4) {
+                    const btns = document.querySelectorAll('.option-btn');
+                    if (btns[num - 1] && !btns[num - 1].disabled && !state.isGameOver) {
+                        btns[num - 1].click();
+                    }
+                }
+                if ((e.key === 'Enter' || e.key === ' ') && !state.isGameOver) {
+                    const nextBtn = document.getElementById('nextBtn');
+                    if (nextBtn.classList.contains('show')) {
+                        e.preventDefault();
+                        nextBtn.click();
+                    }
+                }
+            });
+
+            document.addEventListener('click', () => { initAudio(); }, { once: true });
+            document.addEventListener('touchstart', () => { initAudio(); }, { once: true });
+
+            const config = getLevelConfig(state.level);
+            state.questions = generateQuestions(state.level);
+            state.totalQuestions = state.questions.length;
+            loadQuestion(0);
+            renderLeaderboard();
+            document.getElementById('gameSubtitle').textContent =
+                `Level: ${config.label} • ${config.total} soal • ${config.timer}s`;
+
+            setTimeout(() => {
+                if (audioCtx && audioCtx.state === 'running') {
+                    startMusic();
+                }
+            }, 500);
+        });
+
+        document.addEventListener('click', () => {
+            if (!isMusicPlaying && audioCtx && audioCtx.state === 'running') {
+                startMusic();
+            }
+        }, { passive: true });
+    </script>
+</body>
+</html>
